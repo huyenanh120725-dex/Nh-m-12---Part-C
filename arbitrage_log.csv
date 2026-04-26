@@ -1,0 +1,1 @@
+timestamp_detected,pair,exchange_buy,price_ask,size_available_buy,exchange_sell,price_bid,size_available_sell,spread_pct_gross,fee_est_pct,spread_pct_net,notional_simulated_usdt,profit_theoretical_usdt,latency_ms
